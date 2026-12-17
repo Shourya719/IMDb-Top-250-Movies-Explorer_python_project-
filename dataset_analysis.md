@@ -21,14 +21,36 @@
 - Financial columns need inspection before conversion.
 - Runtime should be converted into a numerical duration, preferably minutes.
 
-## Questions for Analysis
-1. Which genres are most common?
-2. Which decades have the most movies?
-3. How are IMDb ratings distributed?
-4. Which directors appear most frequently?
-5. Is there a relationship between runtime and rating?
+## Data Cleaning
+- Created a separate cleaned DataFrame using the original dataset.
+- Converted budget and box_office columns into numeric data types.
+- Replaced unavailable and invalid financial values with NaN instead of inventing replacement values.
+- Removed (estimated) labels from box-office values while preserving the numerical amounts.
+- Converted movie runtimes from hours and minutes into a new runtime_minutes column.
+- Preserved the original run_time column and the original dataset.
+- Exported the cleaned dataset as IMDB Top 250 Movies Cleaned.csv.
 
-## Pending Investigation
-- Inspect currency symbols and formatting.
-- Inspect runtime formats.
-- Determine appropriate data types before cleaning.
+## Exploratory Data Analysis
+
+### 1. Genre Distribution
+
+- Extracted individual genres from the original comma-separated genre values.
+- Removed unnecessary whitespace from genre names.
+- Flattened the genre lists and calculated individual genre frequencies.
+- Ranked genres by frequency.
+- Created visualizations to examine the distribution of the top 10 genres.
+
+### Key Findings
+
+- Most frequent genre: Drama
+- Second most frequent genre: Adventure
+- Third most frequent genre: Crime
+
+### Visualizations
+
+- Top 10 genres — Horizontal Bar Chart
+- Top 10 genres — Pie Chart
+
+### Analytical Note
+
+Movies can belong to multiple genres. Therefore, genre frequencies are not mutually exclusive, and their percentages need to be interpreted according to the chosen denominator.
