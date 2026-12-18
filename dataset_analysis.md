@@ -54,3 +54,34 @@
 ### Analytical Note
 
 Movies can belong to multiple genres. Therefore, genre frequencies are not mutually exclusive, and their percentages need to be interpreted according to the chosen denominator.
+
+## Rating Analysis
+
+### 1. Descriptive Statistics
+- Total movies analysed: 250
+- Median IMDb rating: 8.2
+- Q1 (25th percentile): 8.1
+- Q3 (75th percentile): 8.4
+- Interquartile Range (IQR): 0.3000000000000007
+- Skewness: +1.458734966633795
+
+### 2. Rating Distribution
+- Created a histogram to examine the distribution of IMDb ratings.
+- Added a vertical reference line to indicate the mean rating (clean_df["rating"].mean()).
+- Created a box plot to examine the median, quartiles, spread and potential outliers.
+
+### 3. Rating Comparisons
+- Counted movies with ratings greater than or equal to 9.0 (count1=7).
+- Counted movies with ratings below 8.0 (count2=0).
+- Calculated the percentage of movies with ratings between 8.0 and 8.9 (inclusive) (count3=243, percentage=(count3/250)*10=97.2).
+
+### 4. Key Findings
+- The middle 50% of movies have ratings between 8.1 and 8.4.
+- The IQR of 0.3 indicates a relatively narrow spread in the middle 50% of ratings.
+- The median is closer to Q1 than Q3, indicating greater spread above the median within the middle 50%.
+- The positive skewness value (+1.459) indicates a right-skewed rating distribution.
+- The box plot shows potential outliers that should be examined further.
+
+### 5. Visualizations
+- IMDb Rating Distribution (Histogram)
+- IMDb Rating Box Plot
