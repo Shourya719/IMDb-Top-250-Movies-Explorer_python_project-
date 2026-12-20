@@ -166,3 +166,32 @@ Two visualizations were created:
 - A majority (59.2%) of movies run longer than two hours.
 - The runtime distribution is positively skewed.
 - Six potential outliers were identified using the IQR method and inspected separately.
+
+## Overall Insights and Conclusion
+
+### 1. Overall Findings
+
+The analysis of IMDb Top 250 Movies revealed several patterns in the dataset:
+
+- **Genre Distribution:** Drama, Adventure and Crime are among the most frequently represented genres in the dataset.
+- **Release-Year Distribution:** Movies released from 1990 onwards account for 55.2% of the dataset. The 2000s have the highest representation, with 48 movies.
+- **Rating Distribution:** The median IMDb rating is 8.2, and 97.2% of movies have ratings between 8.0 and 8.9. The rating distribution is positively skewed.
+- **Runtime Distribution:** The average runtime is approximately 129 minutes. A majority of movies (59.2%) have runtimes exceeding 120 minutes.
+
+### 2. Conclusion
+
+This project explored the IMDb Top 250 Movies dataset through data inspection, cleaning, exploratory data analysis and visualization.
+
+The analysis showed that the selected movies are generally highly rated, with most ratings concentrated between 8.0 and 8.9. Drama, Adventure and Crime are among the prominent genres, while movies released from the 1990s onwards make up a slightly larger share of the dataset.
+
+Runtime analysis indicated that movies in the Top 250 are generally longer than two hours, with the majority falling between 120 and 180 minutes.
+
+Overall, this project provided practical experience in data cleaning, handling missing and inconsistent values, extracting information from text, descriptive statistics, distribution analysis, outlier detection and data visualization using Python.
+
+### 3. Limitations
+
+- The dataset represents IMDb's Top 250 selection and does not represent all movies.
+- Genre frequencies are not mutually exclusive because a movie can belong to multiple genres.
+- Budget and box-office information contained missing or unavailable values.
+- The 2020s represent an incomplete decade in the dataset.
+- The findings describe patterns and associations within the dataset and do not establish causal relationships.
